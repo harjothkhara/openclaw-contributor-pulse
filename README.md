@@ -24,7 +24,7 @@ PRs with GitHub author association `OWNER`, `MEMBER`, or `COLLABORATOR`, and bot
 
 The maintainer board can be filtered by area to see recent work relevant to a PR. It is not a Discord tagging directory: GitHub handles are not verified Discord handles. [OpenClaw's contribution guide](https://github.com/openclaw/openclaw/blob/main/CONTRIBUTING.md#issue-pr-and-contact-routing) says to let issue forms, labels, automation, and CODEOWNERS route normal reviews, and to mention a maintainer only when an owned path or documented responsibility is directly relevant to a decision.
 
-Priority and rating use the PR's actual GitHub labels. Type uses a type label when present, then a clearly marked inference from conventional title prefixes such as `fix:` and `feat:`. Area tags use OpenClaw's `app:`, `channel:`, `plugin:`, and `extensions:` labels, plus estimates from titles and other labels. No PR file paths or linked issue metadata are fetched, so these classifications should be checked against the linked PR before making decisions based on them.
+Priority and rating use the PR's actual GitHub labels. Type uses a type label when present, then a clearly marked inference from conventional title prefixes such as `fix:` and `feat:`. Area tags use OpenClaw's `app: ios`, `app: android`, `app: macos`, `app: web-ui`, `channel:`, `plugin:`, and `extensions:` labels (other `app:` labels are ignored), plus estimates from titles and other labels; a PR matching none is tagged “Other / core”. No PR file paths or linked issue metadata are fetched, so these classifications should be checked against the linked PR before making decisions based on them.
 
 ## GitHub Developer Program
 
